@@ -107,10 +107,9 @@ Because this is "Proxied", the `Content` target is ignored and CF DNS returns th
 
 - 3 . Start client: `durafetch --config-file ./config.json`
 
-# Pricing
+# License
 
 - [License](LICENSE)
-- [https://durafetch.com#pricing](https://durafetch.com#pricing)
 
 # Scalability
 
